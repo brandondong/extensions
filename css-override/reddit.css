@@ -1,6 +1,7 @@
 /* Need to bump up the specificity. */
 body:not(div) {
     cursor: initial !important;
+    overflow: initial !important;
 }
 
 /* Disable broken video + content pinning. */
@@ -19,5 +20,9 @@ div.pinnable-content.pinned * {
 }
 
 .buffering-controls {
+    display: none !important;
+}
+
+#left-sidebar-container {
     display: none !important;
 }

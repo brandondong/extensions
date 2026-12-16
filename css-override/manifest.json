@@ -15,10 +15,8 @@
     {
       "matches": [
         "https://ki-editor.org/*",
-        "https://spacetimedb.com/*"
-      ],
-      "css": [
-        "disable-custom-scrollbar.css"
+        "https://spacetimedb.com/*",
+        "https://thelibre.news/*"
       ],
       "js": [
         "disable-custom-scrollbar.js"
@@ -26,7 +24,8 @@
     },
     {
       "matches": [
-        "https://danluu.com/*"
+        "https://danluu.com/*",
+        "https://asciipr0n.com/*"
       ],
       "css": [
         "reset.css"
@@ -82,7 +81,7 @@
     },
     {
       "matches": [
-        "https://sudokupad.app/*"
+        "https://*.sudokupad.app/*"
       ],
       "css": [
         "sudokupad.css"
